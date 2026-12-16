@@ -137,7 +137,8 @@ With love,
 
 // ---------- Google Sheets (Apps Script) ----------
 
-export const APPS_SCRIPT_URL = (import.meta.env?.VITE_GOOGLE_APPS_SCRIPT_URL as string | undefined) || '';
+export const APPS_SCRIPT_URL =
+  'https://script.google.com/macros/s/AKfycbyBjfKYNux305EgXTvZgcIvYLh-9Rphy-azLKhqb700ip2OBFsGL7xs6vLoIloGs_TX/exec';
 
 /** Sends a row to the Apps Script web app. Throws if the URL is not configured. */
 export async function submitToSheet(sheet: 'RSVP' | 'WISH', data: Record<string, string>) {
