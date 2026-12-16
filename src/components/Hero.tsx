@@ -20,7 +20,7 @@ export const Hero: React.FC<{ guestName?: string }> = ({ guestName }) => {
         style={{ y: y1, scale }}
       >
         <img
-          src="/images/a.jpg"
+          src="/a/a.jpeg"
           alt={COUPLE_NAMES}
           className="w-full h-full object-cover opacity-90"
           style={{ objectPosition: 'center 20%' }}
