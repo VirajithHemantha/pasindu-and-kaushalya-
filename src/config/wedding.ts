@@ -5,7 +5,7 @@ export const WEDDING = {
   groom: {
     name: 'Pasindu',
     father: 'Mr. Sirisoma Abeygunawardhana',
-    mother: 'Mrs. Kamudani Pradeepa',
+    mother: 'Mrs. Kumuduni Pradeepa',
     phone: '075 800 1346',
   },
   bride: {
